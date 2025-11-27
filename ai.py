@@ -36,7 +36,7 @@ os.environ['LANGCHAIN_ENDPOINT'] = 'https://api.smith.langchain.com'
 os.environ['LANGCHAIN_API_KEY'] = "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"
 os.environ["LANGCHAIN_PROJECT"] = "estyl"
 os.environ['TAVILY_API_KEY'] = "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"
-os.environ["OPENAI_API_KEY"] = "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"
+os.environ["OPENAI_API_KEY"] = ""
 
 import sys
 from pathlib import Path
